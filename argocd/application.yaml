@@ -1,0 +1,21 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: subnet-api
+  namespace: argocd
+spec:
+  project: default
+  source:
+    # Change this if your GitHub username or repository name is different.
+    repoURL: https://github.com/atharva2109/kubernetes-gitops-platform.git
+    targetRevision: main
+    path: helm/subnet-api
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: subnet-api
+  syncPolicy:
+    automated:
+      prune: true     # delete resources that were removed from Git
+      selfHeal: true  # undo manual changes made in the cluster
+    syncOptions:
+      - CreateNamespace=true

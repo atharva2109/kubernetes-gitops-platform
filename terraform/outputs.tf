@@ -1,0 +1,4 @@
+output "configure_kubectl" {
+  description = "Run this command to point kubectl at the cluster"
+  value       = "aws eks update-kubeconfig --region ${var.region} --name ${module.eks.cluster_name}"
+}
