@@ -1,4 +1,4 @@
-replicaCount: 2
+replicaCount: 3
 
 # The CI pipeline rewrites this file's repository and tag after every
 # successful build on main. Argo CD then deploys the change.
