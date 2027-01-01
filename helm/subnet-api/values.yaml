@@ -4,7 +4,7 @@ replicaCount: 3
 # successful build on main. Argo CD then deploys the change.
 image:
   repository: ghcr.io/atharva2109/kubernetes-gitops-platform
-  tag: "f7e1e7eea80ba31f6ead5b6aa7f6a86592b1ceef"
+  tag: "781e1652f22ef12c0aa300c7034614c7b29729fb"
   pullPolicy: IfNotPresent
 
 service:
