@@ -26,6 +26,6 @@ autoscaling:
 
 # Needs the Prometheus Operator (kube-prometheus-stack) in the cluster.
 serviceMonitor:
-  enabled: false
+  enabled: true
   # Must match the Helm release name of kube-prometheus-stack.
   release: monitoring
